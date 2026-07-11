@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+data/db_fallback/
+data/vector_db/
+frontend/dist/
+reports/*.pdf
+sample_policies/*.pdf

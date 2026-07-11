@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card-premium {
+    @apply bg-white border border-border rounded-xl shadow-sm;
+  }
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-blue-700 font-medium py-2 px-4 rounded-lg transition-colors;
+  }
+  .btn-outline {
+    @apply bg-transparent border border-gray-200 text-foreground hover:bg-gray-50 font-medium py-2 px-4 rounded-lg transition-colors;
+  }
+}
