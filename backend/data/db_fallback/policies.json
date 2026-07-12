@@ -14,5 +14,558 @@
         "obligations": [],
         "sections": [],
         "_id": "6ccae3c7-fa6e-419f-8e6c-4c0928e76677"
+    },
+    {
+        "filename": "Acceptable_Use_Policy_2020.pdf",
+        "content_text": "Acceptable Use Policy (2020)\nOwner: HR\nLast Reviewed: 2020-01-12\n1. Employees should use company systems for business purposes.\n2. Software downloads must be approved.\n3. Personal devices should not store confidential information.\n4. Users must report security incidents immediately.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "HR",
+            "version": "1.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "SHOULD",
+                "frequency": "",
+                "original_text": "Employees should use company systems for business purposes."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Software downloads must be approved."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "SHOULD",
+                "frequency": "",
+                "original_text": "Personal devices should not store confidential information."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Users must report security incidents immediately."
+            }
+        ],
+        "sections": [],
+        "_id": "9162838b-74bb-4a82-955b-609c800228b6"
+    },
+    {
+        "filename": "Cloud_Security_Policy_2024.pdf",
+        "content_text": "Cloud Security Policy (2024)\nVersion: 2.0\nOwner: Cloud Engineering\nLast Reviewed: 2024-08-10\n1. Cloud accounts must enforce Multi-Factor Authentication (MFA).\n2. Passwords must NOT be rotated periodically unless there is evidence of compromise.\n3. Access keys must be rotated every 90 days.\n4. TLS 1.2 or above is mandatory.\n5. Root accounts must not be used for daily operations.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "Cloud Engineering",
+            "version": "2.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [
+                "TLS"
+            ],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Cloud accounts must enforce Multi-Factor Authentication (MFA)."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Passwords must NOT be rotated periodically unless there is evidence of compromise."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Access keys must be rotated every 90 days."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Root accounts must not be used for daily operations."
+            }
+        ],
+        "sections": [],
+        "_id": "c7c5f2bf-747d-431d-afb9-722bf6afc9aa"
+    },
+    {
+        "filename": "Data_Classification_Policy_2022.pdf",
+        "content_text": "Data Classification Policy (2022)\nOwner: Compliance\nLast Reviewed: 2022-05-20\n1. Confidential data must be encrypted at rest.\n2. Personal data shall be retained for 7 years unless regulations require otherwise.\n3. Public data does not require encryption.\n4. Data owners must classify all information assets.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "Compliance",
+            "version": "1.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [
+                "Encryption",
+                "SHA"
+            ],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Confidential data must be encrypted at rest."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Personal data shall be retained for 7 years unless regulations require otherwise."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Data owners must classify all information assets."
+            }
+        ],
+        "sections": [],
+        "_id": "1e9dde3b-959f-46c8-b3dc-5f91fffdf858"
+    },
+    {
+        "filename": "Data_Retention_Policy_2023.pdf",
+        "content_text": "Data Retention Policy (2023)\nOwner: Legal\nLast Reviewed: 2023-11-01\n1. Financial records must be retained for 7 years.\n2. Personal data must be deleted upon verified user request unless legal obligations require retenti\non.\n3. Backup media must be securely destroyed after expiration.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "Legal",
+            "version": "1.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Financial records must be retained for 7 years."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Personal data must be deleted upon verified user request unless legal obligations require retenti\non."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Backup media must be securely destroyed after expiration."
+            }
+        ],
+        "sections": [],
+        "_id": "ca113488-207a-42de-9950-34a6ea7810be"
+    },
+    {
+        "filename": "Network_Security_Policy_2021.pdf",
+        "content_text": "Network Security Policy (2021)\nOwner: Infrastructure\nLast Reviewed: 2021-09-30\n1. All remote users must connect through VPN.\n2. Firewalls must deny inbound traffic by default.\n3. TLS 1.0 may be used for legacy systems.\n4. Network logs must be retained for 1 year.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "Infrastructure",
+            "version": "1.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [
+                "TLS"
+            ],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "All remote users must connect through VPN."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Firewalls must deny inbound traffic by default."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Network logs must be retained for 1 year."
+            }
+        ],
+        "sections": [],
+        "_id": "4b308703-d01d-471e-965f-1ce2addd9e2d"
+    },
+    {
+        "filename": "Password_Policy_2021.pdf",
+        "content_text": "Password Policy (2021)\nVersion: 1.0\nOwner: IT Security\nLast Reviewed: 2021-03-15\n1. All employees must use passwords with at least 12 characters.\n2. Passwords must be rotated every 90 days.\n3. Password reuse is prohibited for the last 5 passwords.\n4. MFA should be enabled where available.\n5. Passwords must never be shared.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "IT Security",
+            "version": "1.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [
+                "SHA"
+            ],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "All employees must use passwords with at least 12 characters."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Passwords must be rotated every 90 days."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "SHOULD",
+                "frequency": "",
+                "original_text": "MFA should be enabled where available."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Passwords must never be shared."
+            }
+        ],
+        "sections": [],
+        "_id": "a46da1fa-7501-4da9-8f0e-27147fcd2e20"
+    },
+    {
+        "filename": "Acceptable_Use_Policy_2020.pdf",
+        "content_text": "Acceptable Use Policy (2020)\nOwner: HR\nLast Reviewed: 2020-01-12\n1. Employees should use company systems for business purposes.\n2. Software downloads must be approved.\n3. Personal devices should not store confidential information.\n4. Users must report security incidents immediately.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "HR",
+            "version": "1.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "SHOULD",
+                "frequency": "",
+                "original_text": "Employees should use company systems for business purposes."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Software downloads must be approved."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "SHOULD",
+                "frequency": "",
+                "original_text": "Personal devices should not store confidential information."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Users must report security incidents immediately."
+            }
+        ],
+        "sections": [],
+        "_id": "53e4a3d7-68d7-4724-bfe8-0fb4785ecf07"
+    },
+    {
+        "filename": "Cloud_Security_Policy_2024.pdf",
+        "content_text": "Cloud Security Policy (2024)\nVersion: 2.0\nOwner: Cloud Engineering\nLast Reviewed: 2024-08-10\n1. Cloud accounts must enforce Multi-Factor Authentication (MFA).\n2. Passwords must NOT be rotated periodically unless there is evidence of compromise.\n3. Access keys must be rotated every 90 days.\n4. TLS 1.2 or above is mandatory.\n5. Root accounts must not be used for daily operations.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "Cloud Engineering",
+            "version": "2.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [
+                "TLS"
+            ],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Cloud accounts must enforce Multi-Factor Authentication (MFA)."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Passwords must NOT be rotated periodically unless there is evidence of compromise."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Access keys must be rotated every 90 days."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Root accounts must not be used for daily operations."
+            }
+        ],
+        "sections": [],
+        "_id": "a0bb5c14-cb0a-433f-8d29-c524a30747b3"
+    },
+    {
+        "filename": "Acceptable_Use_Policy_2020.pdf",
+        "content_text": "Acceptable Use Policy (2020)\nOwner: HR\nLast Reviewed: 2020-01-12\n1. Employees should use company systems for business purposes.\n2. Software downloads must be approved.\n3. Personal devices should not store confidential information.\n4. Users must report security incidents immediately.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "HR",
+            "version": "1.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "SHOULD",
+                "frequency": "",
+                "original_text": "Employees should use company systems for business purposes."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Software downloads must be approved."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "SHOULD",
+                "frequency": "",
+                "original_text": "Personal devices should not store confidential information."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Users must report security incidents immediately."
+            }
+        ],
+        "sections": [],
+        "_id": "fdd79bbb-9c7e-419e-b5c5-c4c22d59f3b2"
+    },
+    {
+        "filename": "Cloud_Security_Policy_2024.pdf",
+        "content_text": "Cloud Security Policy (2024)\nVersion: 2.0\nOwner: Cloud Engineering\nLast Reviewed: 2024-08-10\n1. Cloud accounts must enforce Multi-Factor Authentication (MFA).\n2. Passwords must NOT be rotated periodically unless there is evidence of compromise.\n3. Access keys must be rotated every 90 days.\n4. TLS 1.2 or above is mandatory.\n5. Root accounts must not be used for daily operations.\n\n",
+        "metadata": {
+            "title": "Untitled Policy",
+            "owner": "Cloud Engineering",
+            "version": "2.0",
+            "review_date": "",
+            "next_review_date": "",
+            "technologies": [
+                "TLS"
+            ],
+            "keywords": []
+        },
+        "obligations": [
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Cloud accounts must enforce Multi-Factor Authentication (MFA)."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Passwords must NOT be rotated periodically unless there is evidence of compromise."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Access keys must be rotated every 90 days."
+            },
+            {
+                "subject": "System/User",
+                "action": "comply",
+                "object_target": "policy requirement",
+                "scope": "Global",
+                "condition": "",
+                "strength": "MUST",
+                "frequency": "",
+                "original_text": "Root accounts must not be used for daily operations."
+            }
+        ],
+        "sections": [],
+        "_id": "0848df2c-fd21-408d-a392-b75138b078c0"
     }
 ]
